@@ -1,0 +1,2 @@
+NSLocationWhenInUseUsageDescription = "Permission requise pour enregistrer la position de votre parcelle agricole";
+NSContactsUsageDescription = "Permission requise pour contact";
