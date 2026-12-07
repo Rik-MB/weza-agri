@@ -136,6 +136,7 @@ dependencies:
   cupertino_icons: ^1.0.0
 
 dependency_overrides:
+  collection: 1.18.0
   font_awesome_flutter: 11.0.0
   http: 1.6.0
   intl: 0.20.3
@@ -215,5 +216,3 @@ flutter:
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/custom-fonts/#from-packages
 
-dependency_overrides:
-  collection: 1.18.0
